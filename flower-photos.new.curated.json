@@ -1,0 +1,159 @@
+{
+ "picked": {
+  "alstroemeria": [
+   [
+    "alstroemeria-1",
+    "orange"
+   ],
+   [
+    "alstroemeria-3",
+    "yellow"
+   ]
+  ],
+  "anemone": [
+   [
+    "anemone-1",
+    "red"
+   ],
+   [
+    "anemone-4",
+    "purple"
+   ]
+  ],
+  "anthurium": [
+   [
+    "anthurium-1",
+    "red"
+   ],
+   [
+    "anthurium-3",
+    "pink"
+   ],
+   [
+    "anthurium-4",
+    "red"
+   ]
+  ],
+  "aster": [
+   [
+    "aster-3",
+    "purple"
+   ]
+  ],
+  "baby-blue": [
+   [
+    "baby-blue-3",
+    "green"
+   ]
+  ],
+  "bunny-tail": [
+   [
+    "bunny-tail-3",
+    "cream"
+   ],
+   [
+    "bunny-tail-4",
+    "cream"
+   ]
+  ],
+  "calla-lily": [
+   [
+    "calla-lily-1",
+    "white"
+   ]
+  ],
+  "dahlia": [
+   [
+    "dahlia-2",
+    "pink"
+   ],
+   [
+    "dahlia-3",
+    "orange"
+   ]
+  ],
+  "delphinium": [
+   [
+    "delphinium-2",
+    "blue"
+   ]
+  ],
+  "freesia": [
+   [
+    "freesia-1",
+    "white"
+   ],
+   [
+    "freesia-2",
+    "yellow"
+   ]
+  ],
+  "iris": [
+   [
+    "iris-1",
+    "purple"
+   ],
+   [
+    "iris-3",
+    "peach"
+   ]
+  ],
+  "protea": [
+   [
+    "protea-1",
+    "pink"
+   ],
+   [
+    "protea-2",
+    "pink"
+   ],
+   [
+    "protea-3",
+    "pink"
+   ]
+  ],
+  "silver-dollar": [
+   [
+    "silver-dollar-2",
+    "green"
+   ]
+  ],
+  "snapdragon": [
+   [
+    "snapdragon-1",
+    "pink"
+   ]
+  ],
+  "stock": [
+   [
+    "stock-3",
+    "pink"
+   ]
+  ],
+  "sweet-pea": [
+   [
+    "sweet-pea-3",
+    "purple"
+   ],
+   [
+    "sweet-pea-4",
+    "purple"
+   ]
+  ],
+  "waxflower": [
+   [
+    "waxflower-1",
+    "white"
+   ]
+  ]
+ },
+ "skipped": [
+  "lavender",
+  "leather-fern",
+  "olive",
+  "pampas",
+  "pittosporum",
+  "solidago"
+ ],
+ "note": "garden rose = duplicate of rose; matthiola = stock"
+}

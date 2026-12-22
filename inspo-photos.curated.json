@@ -1,0 +1,116 @@
+[
+ {
+  "occasion": "graduation",
+  "image": "https://images.pexels.com/photos/33226870/pexels-photo-33226870/free-photo-of-graduation-bouquet-with-pink-roses-and-message.jpeg",
+  "source": "https://www.pexels.com/photo/graduation-bouquet-with-pink-roses-and-message-33226870/",
+  "license": "Pexels License",
+  "file": "graduation-1.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "graduation",
+  "image": "https://images.pexels.com/photos/32992320/pexels-photo-32992320/free-photo-of-beautiful-graduate-with-bouquet-celebrating.jpeg",
+  "source": "https://www.pexels.com/photo/beautiful-graduate-with-bouquet-celebrating-32992320/",
+  "license": "Pexels License",
+  "file": "graduation-2.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "graduation",
+  "image": "https://images.pexels.com/photos/32328002/pexels-photo-32328002/free-photo-of-graduate-taking-selfie-with-bouquet-of-flowers.jpeg",
+  "source": "https://www.pexels.com/photo/graduate-taking-selfie-with-bouquet-of-flowers-32328002/",
+  "license": "Pexels License",
+  "file": "graduation-3.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "dinner",
+  "image": "https://images.pexels.com/photos/15198293/pexels-photo-15198293/free-photo-of-tulips-on-table-and-couple-hands-holding-glasses-of-champagne.jpeg",
+  "source": "https://www.pexels.com/photo/tulips-on-table-and-couple-hands-holding-glasses-of-champagne-15198293/",
+  "license": "Pexels License",
+  "file": "dinner-1.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "dinner",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bany_De_Primavera_%2835441292%29.jpeg/960px-Bany_De_Primavera_%2835441292%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Bany_De_Primavera_(35441292).jpeg",
+  "license": "CC BY-SA 3.0",
+  "file": "dinner-2.jpg",
+  "replaced_original": {
+   "image": "https://images.pexels.com/photos/39219362/pexels-photo-39219362/free-photo-of-romantic-candlelit-dinner-with-wine-and-flowers.jpeg",
+   "source": "https://www.pexels.com/photo/romantic-candlelit-dinner-with-wine-and-flowers-39219362/",
+   "reason": "the flowers are barely visible"
+  },
+  "author": "Anna Valentí",
+  "replacement": true
+ },
+ {
+  "occasion": "dinner",
+  "image": "https://images.pexels.com/photos/6248868/pexels-photo-6248868.jpeg",
+  "source": "https://www.pexels.com/photo/smiling-couple-having-date-in-restaurant-with-bouquet-and-food-6248868/",
+  "license": "Pexels License",
+  "file": "dinner-3.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "anniversary",
+  "image": "https://images.pexels.com/photos/36117537/pexels-photo-36117537/free-photo-of-elegant-pink-rose-bouquet-in-soft-light.jpeg",
+  "source": "https://www.pexels.com/photo/elegant-pink-rose-bouquet-in-soft-light-36117537/",
+  "license": "Pexels License",
+  "file": "anniversary-1.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "anniversary",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Asim%2BSilke_138.jpg/960px-Asim%2BSilke_138.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Asim%2BSilke_138.jpg",
+  "license": "CC BY-SA 3.0",
+  "file": "anniversary-2.jpg",
+  "replaced_original": {
+   "image": "https://images.pexels.com/photos/31860717/pexels-photo-31860717/free-photo-of-vibrant-bouquet-of-pink-roses-in-elegant-wrapping.jpeg",
+   "source": "https://www.pexels.com/photo/vibrant-bouquet-of-pink-roses-in-elegant-wrapping-31860717/",
+   "reason": "coral/orange roses in a teal wrap, not pink"
+  },
+  "author": "Meh",
+  "replacement": true
+ },
+ {
+  "occasion": "anniversary",
+  "image": "https://images.pexels.com/photos/8305326/pexels-photo-8305326.jpeg",
+  "source": "https://www.pexels.com/photo/close-up-shot-of-a-pink-roses-bouquet-8305326/",
+  "license": "Pexels License",
+  "file": "anniversary-3.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "birthday",
+  "image": "https://images.pexels.com/photos/28883124/pexels-photo-28883124/free-photo-of-woman-celebrating-28th-birthday-with-pink-roses.jpeg",
+  "source": "https://www.pexels.com/photo/woman-celebrating-28th-birthday-with-pink-roses-28883124/",
+  "license": "Pexels License",
+  "file": "birthday-1.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ },
+ {
+  "occasion": "birthday",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Blumenstr%C3%A4u%C3%9Fe_mit_Rosen_und_Gerbera_August_2012.JPG/960px-Blumenstr%C3%A4u%C3%9Fe_mit_Rosen_und_Gerbera_August_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Blumenstr%C3%A4u%C3%9Fe_mit_Rosen_und_Gerbera_August_2012.JPG",
+  "license": "CC BY-SA 3.0",
+  "file": "birthday-2.jpg",
+  "replaced_original": {
+   "image": "https://images.pexels.com/photos/13629035/pexels-photo-13629035.jpeg",
+   "source": "https://www.pexels.com/photo/woman-in-pink-long-sleeve-shirt-holding-pink-rose-bouquet-13629035/",
+   "reason": "coral roses, not pink"
+  },
+  "author": "4028mdk09",
+  "replacement": true
+ },
+ {
+  "occasion": "birthday",
+  "image": "https://images.pexels.com/photos/34474071/pexels-photo-34474071/free-photo-of-elegant-pink-and-white-floral-bouquet-close-up.jpeg",
+  "source": "https://www.pexels.com/photo/elegant-pink-and-white-floral-bouquet-close-up-34474071/",
+  "license": "Pexels License",
+  "file": "birthday-3.jpg",
+  "author": "Pexels contributor (named on the source page)"
+ }
+]

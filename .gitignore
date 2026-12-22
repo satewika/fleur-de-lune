@@ -1,0 +1,19 @@
+# local / tooling
+.DS_Store
+.impeccable/
+node_modules/
+.venv/
+.env*
+*.onnx
+.u2net/
+
+# raw photos and working files (not used by the web)
+assets/original/
+assets/cutout/
+assets/rejected/
+assets/new/
+qa/
+referensi-*.jpg
+fleur-de-lune-prompt.md
+flower-photos.json
+inspo-photos.json

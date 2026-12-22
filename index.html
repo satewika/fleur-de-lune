@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fleur de Lune: bouquet studio (design concept)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cpath d='M32 6A24 24 0 1 0 54 38A19 19 0 1 1 32 6Z' fill='%236E2A45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg id="gdefs" width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="gd"></defs></svg>
+
+<section id="hero" aria-label="Flower of the moment">
+  <header class="hnav">
+    <a class="brand" href="./" aria-label="Fleur de Lune"><span class="brandLogo"></span><span class="wm">Fleur <em>de</em> Lune</span></a>
+    <span class="sp"></span><span class="dcn">Design concept</span>
+    <a class="hl-link" href="#bench">Workbench</a>
+    <button class="hl-link" id="hCredits">Photo credits</button>
+  </header>
+  <div class="glow" aria-hidden="true"></div>
+  <div id="heroGL" aria-hidden="true"></div>
+  <div class="hleft">
+    <p class="idx"><span id="hIdx">01</span> / <span id="hTot">06</span></p>
+    <h1 id="hName">Peony</h1>
+    <p class="latin" id="hLatin"></p>
+    <p class="mean" id="hMean"></p>
+    <div class="hbtns"><button class="btn rose" id="hAdd">Add to my bouquet</button><a class="btn ghost" href="#bench">Build a bouquet</a></div>
+  </div>
+  <aside class="hright" aria-label="Flower details">
+    <dl id="hDetails"></dl>
+    <div class="hnavs"><button class="ar" id="hPrev" aria-label="Previous flower">&larr;</button><div id="hDots" class="dots" role="tablist"></div><button class="ar" id="hNext" aria-label="Next flower">&rarr;</button></div>
+  </aside>
+  <a class="down" href="#bench" aria-label="Scroll to the workbench"><span>Workbench</span><i></i></a>
+  <p class="fallback" id="hFallback" hidden></p>
+</section>
+
+<section id="bench">
+<div id="wb" data-tab="flowers" data-dock="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Fleur de Lune"><span class="brandLogo"></span><span class="wm">Fleur <em>de</em> Lune</span></a>
+    <button class="btn hot" id="btnBeginner"><span>New here? Make it for me</span></button>
+    <span class="dcn">Design concept</span>
+    <span class="sp"></span>
+    <button class="btn" id="btnCredits">Photo credits</button>
+    <button class="btn" id="btnReset">Start over</button>
+    <button class="btn ic" id="btnMute" aria-pressed="false" aria-label="Mute sound" title="Mute sound"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="x" d="M16 9l5 6M21 9l-5 6" style="display:none"/></svg></button>
+  </header>
+
+  <aside id="pFlowers" class="shelf" aria-label="Flower buckets">
+    <div class="kindsw" id="kindsw" role="group" aria-label="Fresh or artificial"><button data-k="fresh" aria-pressed="true">Fresh</button><button data-k="art" aria-pressed="false">Artificial</button></div>
+    <p class="kindnote" id="kindnote"></p>
+    <div class="tiers" id="tiers" role="tablist" aria-label="Flower groups"></div>
+    <div class="finder"><input type="search" id="fsearch" placeholder="Search flowers" aria-label="Search flowers" autocomplete="off"><select id="fcol" aria-label="Filter by colour"></select></div>
+    <div class="info" id="info" aria-live="polite"><b>Flower buckets</b><span>Hover or tap a bucket to meet the flower. Tap to add a stem, or drag it onto the table.</span></div>
+    <div class="buckets" id="buckets"></div>
+  </aside>
+
+  <section class="table" aria-label="Workbench">
+    <div class="tbar"><p class="hint" id="hint" aria-live="polite"></p><div class="tools" id="tools" hidden></div></div>
+    <svg id="stage" viewBox="0 0 600 800" role="img" aria-label="Your bouquet on the table">
+      <ellipse id="tsh" cx="300" cy="748" rx="125" ry="12" fill="rgba(70,20,45,.25)" filter="url(#blur6)"/>
+      <g id="bagBack"></g>
+      <g id="bq">
+        <g id="wrapBack"></g><g id="stems"></g><g id="wrapFront"></g><g id="ribbonG"></g><g id="cardG"></g>
+      </g>
+      <g id="bagFront"></g>
+      <g id="ui"></g>
+      <text id="meas" x="0" y="-60" font-size="13" opacity="0"></text>
+    </svg>
+  </section>
+
+  <aside id="pSlip" class="slip" aria-label="Order slip"></aside>
+
+  <section id="dock" class="dock">
+    <nav id="tabs" aria-label="Workbench sections">
+      <button data-tab="flowers" class="mob">Flowers</button>
+      <button data-tab="wrap">Wrap</button><button data-tab="ribbon">Ribbon</button><button data-tab="card">Card</button><button data-tab="ready">Ready-made</button>
+      <button data-tab="slip" class="mob">Slip</button>
+    </nav>
+    <div class="panel" id="pWrap"></div>
+    <div class="panel" id="pRibbon"></div>
+    <div class="panel" id="pCard"></div>
+    <div class="panel" id="pReady"></div>
+  </section>
+</div>
+</section>
+<dialog id="dlg"></dialog>
+<div id="ghost" hidden></div>
+<div id="toast" role="status"></div>
+<script src="photos.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script type="module" src="hero.js"></script>
+</body>
+</html>

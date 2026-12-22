@@ -1,0 +1,865 @@
+[
+ {
+  "category": "rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_rose_with_yellow_inner_petals_in_the_Jardin_botanique_Roger-Van_den_Hende.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_rose_with_yellow_inner_petals_in_the_Jardin_botanique_Roger-Van_den_Hende.jpg",
+  "license": "CC0",
+  "author": "Wilfredo Rodríguez",
+  "file": "rose-1.jpg"
+ },
+ {
+  "category": "rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Closeup_with_drops_%28422932170%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Closeup_with_drops_%28422932170%29.jpg",
+  "license": "CC BY 2.0",
+  "author": "Patty O'Hearn Kickham",
+  "file": "rose-2.jpg",
+  "rejected": "cut-out broken"
+ },
+ {
+  "category": "rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Rose_-_Flickr_-_maticsteve.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Rose_-_Flickr_-_maticsteve.jpg",
+  "license": "CC BY 4.0",
+  "author": "maticsteve",
+  "file": "rose-3.jpg"
+ },
+ {
+  "category": "pink rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_rose_bloom_of_a_climbing_rose_at_Boreham%2C_Essex%2C_England_1.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_rose_bloom_of_a_climbing_rose_at_Boreham%2C_Essex%2C_England_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Acabashi",
+  "file": "pink-rose-1.jpg"
+ },
+ {
+  "category": "pink rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_rose_in_bloom_with_raindrops_Mostar%2C_Bosnia_and_Herzegovina_%282025%29-bs.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_rose_in_bloom_with_raindrops_Mostar%2C_Bosnia_and_Herzegovina_%282025%29-bs.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Minja Klarić",
+  "file": "pink-rose-2.jpg"
+ },
+ {
+  "category": "pink rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_Rose_in_bloom_at_the_Owen_Memorial_Rose_Garden_in_Eugene%2C_Oregon.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_Rose_in_bloom_at_the_Owen_Memorial_Rose_Garden_in_Eugene%2C_Oregon.jpg",
+  "license": "CC BY 2.0",
+  "author": "Rick Obst",
+  "file": "pink-rose-3.jpg"
+ },
+ {
+  "category": "pink rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Light_pink_rose_in_bloom.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Light_pink_rose_in_bloom.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Saadtitan12",
+  "file": "pink-rose-4.jpg"
+ },
+ {
+  "category": "pink rose",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_rose_bloom_of_a_climbing_rose_at_Boreham%2C_Essex%2C_England_3.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_rose_bloom_of_a_climbing_rose_at_Boreham%2C_Essex%2C_England_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Acabashi",
+  "file": "pink-rose-5.jpg"
+ },
+ {
+  "category": "tulip",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20260506_Tulip_closeup_2.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:20260506_Tulip_closeup_2.jpg",
+  "license": "CC0",
+  "author": "DanilWikiUser",
+  "file": "tulip-1.jpg"
+ },
+ {
+  "category": "tulip",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20260506_Tulip_closeup.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:20260506_Tulip_closeup.jpg",
+  "license": "CC0",
+  "author": "DanilWikiUser",
+  "file": "tulip-2.jpg"
+ },
+ {
+  "category": "tulip",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/74_105_Tulip_%28152923761%29.jpeg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:74_105_Tulip_%28152923761%29.jpeg",
+  "license": "CC BY-SA 3.0",
+  "author": "Matthew Bellemare",
+  "file": "tulip-3.jpg"
+ },
+ {
+  "category": "tulip",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White_tulip_%28258334149%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:White_tulip_%28258334149%29.jpg",
+  "license": "CC BY 3.0",
+  "author": "Rob Helf",
+  "file": "tulip-4.jpg"
+ },
+ {
+  "category": "lily",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Closeup_of_Lilium_%27Stargazer%27_%28the_%27Stargazer_lily%27%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_Lilium_%27Stargazer%27_%28the_%27Stargazer_lily%27%29.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Subhrajyoti07",
+  "file": "lily-1.jpg",
+  "rejected": "only stamens, no petals"
+ },
+ {
+  "category": "lily",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Closeup_of_Stamen_and_stigma_of_Lilium_%27Stargazer%27_%28the_%27Stargazer_lily%27%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_Stamen_and_stigma_of_Lilium_%27Stargazer%27_%28the_%27Stargazer_lily%27%29.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Subhrajyoti07",
+  "file": "lily-2.jpg",
+  "rejected": "only stamens, no petals"
+ },
+ {
+  "category": "lily",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flower_closeup_macro.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Flower_closeup_macro.jpg",
+  "license": "Public domain",
+  "author": "Rosendahl",
+  "file": "lily-3.jpg",
+  "rejected": "cut-out lost the flower"
+ },
+ {
+  "category": "gerbera",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerbera_flower_at_Bharat_Bhavan_garden.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Gerbera_flower_at_Bharat_Bhavan_garden.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Suyash Dwivedi",
+  "file": "gerbera-1.jpg"
+ },
+ {
+  "category": "gerbera",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/01_Gerbera_orange.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:01_Gerbera_orange.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Mister rf",
+  "file": "gerbera-2.jpg",
+  "rejected": "cut-out lost the flower"
+ },
+ {
+  "category": "gerbera",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerbera_Daisy_flower_from_North_Macedonia.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Gerbera_Daisy_flower_from_North_Macedonia.jpg",
+  "license": "CC0",
+  "author": "Делфина",
+  "file": "gerbera-3.jpg",
+  "rejected": "not a gerbera cut-out (glittery blue blur)"
+ },
+ {
+  "category": "gerbera",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gerbera_Flowers.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Gerbera_Flowers.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dmitry Makeev",
+  "file": "gerbera-4.jpg",
+  "rejected": "leftover background fragments beside the flower"
+ },
+ {
+  "category": "sunflower",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Helianthus_annuus_%27Tiffany%27_in_the_Jardin_botanique_Roger-Van_den_Hende_1.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_%27Tiffany%27_in_the_Jardin_botanique_Roger-Van_den_Hende_1.jpg",
+  "license": "CC0",
+  "author": "Wilfredo Rodríguez",
+  "file": "sunflower-1.jpg"
+ },
+ {
+  "category": "sunflower",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Helianthus_annuus_%27Tiffany%27_in_the_Jardin_botanique_Roger-Van_den_Hende_3.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_%27Tiffany%27_in_the_Jardin_botanique_Roger-Van_den_Hende_3.jpg",
+  "license": "CC0",
+  "author": "Wilfredo Rodríguez",
+  "file": "sunflower-2.jpg",
+  "rejected": "seed head only, no petals"
+ },
+ {
+  "category": "carnation",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Carnations_flower.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_Carnations_flower.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Rashid Jorvee",
+  "file": "carnation-1.jpg",
+  "rejected": "photo of a bouquet, not a single flower"
+ },
+ {
+  "category": "carnation",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose_and_Carnation_Flower_Bouquet_02.png?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Rose_and_Carnation_Flower_Bouquet_02.png",
+  "license": "CC BY-SA 4.0",
+  "author": "Suyash Dwivedi",
+  "file": "carnation-2.jpg",
+  "rejected": "photo of a bouquet, not a single flower"
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%28MHNT%29_Ranunculus_asiaticus_-_example_of_Totipotency.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:%28MHNT%29_Ranunculus_asiaticus_-_example_of_Totipotency.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Didier Descouens and Boris Presseq",
+  "file": "ranunculus-1.jpg",
+  "rejected": "two buds, one cropped"
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ranunculus_asiaticus_00041.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Ranunculus_asiaticus_00041.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Nevit Dilmen",
+  "file": "ranunculus-2.jpg",
+  "rejected": "only the flower centre"
+ },
+ {
+  "category": "peony",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cottage_garden_pink_peony_bloom_at_Boreham%2C_Essex%2C_England.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Cottage_garden_pink_peony_bloom_at_Boreham%2C_Essex%2C_England.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Acabashi",
+  "file": "peony-1.jpg"
+ },
+ {
+  "category": "peony",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_Peony_Flower_and_unopened_bud.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_Peony_Flower_and_unopened_bud.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "PaulaN",
+  "file": "peony-2.jpg",
+  "rejected": "stray petal fragments and a bud"
+ },
+ {
+  "category": "peony",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_Peony_Flower.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_Peony_Flower.jpg",
+  "license": "CC0",
+  "author": "Nathanieljoyce",
+  "file": "peony-3.jpg"
+ },
+ {
+  "category": "peony",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peony_in_bloom_macro.JPG?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Peony_in_bloom_macro.JPG",
+  "license": "CC BY 2.5",
+  "author": "CyMek",
+  "file": "peony-4.jpg",
+  "rejected": "cut-out broken"
+ },
+ {
+  "category": "peony",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pink_peony_grown_in_Virginia_backyard.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Pink_peony_grown_in_Virginia_backyard.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Mitzi.humphrey",
+  "file": "peony-5.jpg"
+ },
+ {
+  "category": "hydrangea",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hydrangea_serrata-fully_grown_flowers_with_leaves.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydrangea_serrata-fully_grown_flowers_with_leaves.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Sabina Bajracharya",
+  "file": "hydrangea-1.jpg"
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustoma_russellianum_cultivar_1DS-II_3-7674.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_russellianum_cultivar_1DS-II_3-7674.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "SAplants",
+  "file": "lisianthus-1.jpg",
+  "rejected": "grey background ghosting around the buds"
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustoma_russellianum_cultivar_1DS-II_3-7672.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_russellianum_cultivar_1DS-II_3-7672.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "SAplants",
+  "file": "lisianthus-2.jpg",
+  "rejected": "grey background ghosting around the buds"
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eustoma_russellianum_cultivar_1DS-II_3-7675.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_russellianum_cultivar_1DS-II_3-7675.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "SAplants",
+  "file": "lisianthus-3.jpg",
+  "rejected": "grey background ghosting around the buds"
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2015_0403_Eustoma_flowers_and_buds_NL.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:2015_0403_Eustoma_flowers_and_buds_NL.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Takeaway",
+  "file": "lisianthus-4.jpg"
+ },
+ {
+  "category": "chrysanthemum",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White_Chrysanthemum_Flower_%28213142179%29.jpeg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:White_Chrysanthemum_Flower_%28213142179%29.jpeg",
+  "license": "CC BY 3.0",
+  "author": "Aleksei Belta",
+  "file": "chrysanthemum-1.jpg"
+ },
+ {
+  "category": "chrysanthemum",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dscn5183_White_Chrysanthemum_%28213269805%29.jpeg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Dscn5183_White_Chrysanthemum_%28213269805%29.jpeg",
+  "license": "CC BY 3.0",
+  "author": "Aleksei Belta",
+  "file": "chrysanthemum-2.jpg"
+ },
+ {
+  "category": "chrysanthemum",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Autumn_Mums_%28129035267%29.jpeg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Autumn_Mums_%28129035267%29.jpeg",
+  "license": "CC BY 3.0",
+  "author": "Terry Lucas",
+  "file": "chrysanthemum-3.jpg"
+ },
+ {
+  "category": "chrysanthemum",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter_Yellow_%28134920397%29.jpeg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Winter_Yellow_%28134920397%29.jpeg",
+  "license": "CC BY 3.0",
+  "author": "Terry Lucas",
+  "file": "chrysanthemum-4.jpg"
+ },
+ {
+  "category": "orchid",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis_%28aka%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_%28aka%29.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "André Karwath",
+  "file": "orchid-1.jpg"
+ },
+ {
+  "category": "orchid",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis_Cultivar_Mini_01.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_Cultivar_Mini_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Uoaei1",
+  "file": "orchid-2.jpg"
+ },
+ {
+  "category": "orchid",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis_Cultivar_White_01.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_Cultivar_White_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Uoaei1",
+  "file": "orchid-3.jpg"
+ },
+ {
+  "category": "orchid",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis_Cultivar_Yellow_01.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_Cultivar_Yellow_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Uoaei1",
+  "file": "orchid-4.jpg"
+ },
+ {
+  "category": "orchid",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis_July_2020-2.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_July_2020-2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Alvesgaspar",
+  "file": "orchid-5.jpg",
+  "rejected": "grey background shadow on the lower left"
+ },
+ {
+  "category": "orchid",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Phalaenopsis_cultivar_FR_2012.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_cultivar_FR_2012.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "JLPC",
+  "file": "orchid-6.jpg"
+ },
+ {
+  "category": "daisy",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Derek Ramsey (Ram-Man)",
+  "file": "daisy-1.jpg"
+ },
+ {
+  "category": "daisy",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Leucanthemum_vulgare.jpeg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare.jpeg",
+  "license": "CC BY-SA 2.5 ca",
+  "author": "The Cosmonaut",
+  "file": "daisy-2.jpg"
+ },
+ {
+  "category": "daisy",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%A0%D0%BE%D0%BC%D0%B0%D1%88%D0%BA%D0%B0_%28%D0%BD%D0%B8%D0%B2%D1%8F%D0%BD%D0%B8%D0%BA%29_%D0%BD%D0%B0_%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%D0%B5_%D0%9D%D0%BE%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D0%BC%D0%B0%D1%88%D0%BA%D0%B0_%28%D0%BD%D0%B8%D0%B2%D1%8F%D0%BD%D0%B8%D0%BA%29_%D0%BD%D0%B0_%D0%B1%D1%83%D0%BB%D1%8C%D0%B2%D0%B0%D1%80%D0%B5_%D0%9D%D0%BE%D0%B2%D0%B0%D1%82%D0%BE%D1%80%D0%BE%D0%B2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Екатерина Борисова",
+  "file": "daisy-3.jpg"
+ },
+ {
+  "category": "daisy",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Leucanthemum_vulgare_%28Marguerite_commune%29_-_111.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%28Marguerite_commune%29_-_111.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "see file page",
+  "file": "daisy-4.jpg"
+ },
+ {
+  "category": "thumbelina",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinnia_elegans_thumbelina_mini_pink-2-anna_park-yercaud-salem-India.JPG?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Zinnia_elegans_thumbelina_mini_pink-2-anna_park-yercaud-salem-India.JPG",
+  "license": "CC BY-SA 4.0",
+  "author": "Yercaud-elango",
+  "file": "thumbelina-1.jpg",
+  "rejected": "a crowded flowerbed, not a single flower"
+ },
+ {
+  "category": "baby's breath",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Close-up_of_baby%27s_breath_%28Gypsophila_paniculata%29_flowers.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_baby%27s_breath_%28Gypsophila_paniculata%29_flowers.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Avenue",
+  "file": "baby-s-breath-1.jpg"
+ },
+ {
+  "category": "baby's breath",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%BB%BF%E5%A4%A9%E6%98%9F%28%E9%8C%90%E8%8A%B1%E7%B5%B2%E7%9F%B3%E7%AB%B9%29-%E9%87%8D%E7%93%A3_Gypsophila_paniculata_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_%289229894358%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%BF%E5%A4%A9%E6%98%9F%28%E9%8C%90%E8%8A%B1%E7%B5%B2%E7%9F%B3%E7%AB%B9%29-%E9%87%8D%E7%93%A3_Gypsophila_paniculata_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_%289229894358%29.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "阿橋 HQ",
+  "file": "baby-s-breath-2.jpg",
+  "rejected": "wrong flower (white carnation)"
+ },
+ {
+  "category": "statice",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Limonium_sinuatum_RF.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Limonium_sinuatum_RF.jpg",
+  "license": "CC BY 4.0",
+  "author": "Robert Flogaus-Faust",
+  "file": "statice-1.jpg",
+  "rejected": "cut-out lost the plant"
+ },
+ {
+  "category": "statice",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LimoniumSinuatum.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:LimoniumSinuatum.jpg",
+  "license": "Public domain",
+  "author": "Neelix",
+  "file": "statice-2.jpg"
+ },
+ {
+  "category": "statice",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Limonium_sinuatum_-_Flickr_-_Kevin_Thiele.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Limonium_sinuatum_-_Flickr_-_Kevin_Thiele.jpg",
+  "license": "CC BY 2.0",
+  "author": "Kevin Thiele",
+  "file": "statice-3.jpg"
+ },
+ {
+  "category": "caspia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/50-picture_focus_stack_of_dried_statice_flowers_%28Limonium%29_%28PPL2-Enhanced%29_julesvernex2.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:50-picture_focus_stack_of_dried_statice_flowers_%28Limonium%29_%28PPL2-Enhanced%29_julesvernex2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jules Verne Times Two",
+  "file": "caspia-1.jpg"
+ },
+ {
+  "category": "caspia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Limonium_sinuatum_kz02.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Limonium_sinuatum_kz02.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Krzysztof Ziarnek, Kenraiz",
+  "file": "caspia-2.jpg",
+  "rejected": "cut-out lost most of the plant"
+ },
+ {
+  "category": "eucalyptus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eucalyptus_cinerea_leaves.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Eucalyptus_cinerea_leaves.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Geoff Derrin",
+  "file": "eucalyptus-1.jpg"
+ },
+ {
+  "category": "eucalyptus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr-110609-6076-Eucalyptus_cinerea-leaves-Shibuya_Farm_Kula-Maui_%2824469807063%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Starr-110609-6076-Eucalyptus_cinerea-leaves-Shibuya_Farm_Kula-Maui_%2824469807063%29.jpg",
+  "license": "CC BY 3.0 us",
+  "author": "Forest and Kim Starr",
+  "file": "eucalyptus-2.jpg"
+ },
+ {
+  "category": "eucalyptus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr-110331-4506-Eucalyptus_cinerea-leaves-Shibuya_Farm_Kula-Maui_%2824988511871%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Starr-110331-4506-Eucalyptus_cinerea-leaves-Shibuya_Farm_Kula-Maui_%2824988511871%29.jpg",
+  "license": "CC BY 3.0 us",
+  "author": "Forest and Kim Starr",
+  "file": "eucalyptus-3.jpg",
+  "rejected": "cut-out lost most of the plant"
+ },
+ {
+  "category": "ruscus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruscus_hypoglossum_%28Bella_Donna%29_and_palm_leaves.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Ruscus_hypoglossum_%28Bella_Donna%29_and_palm_leaves.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Godwin Borg",
+  "file": "ruscus-1.jpg",
+  "rejected": "cut-out lost the plant"
+ },
+ {
+  "category": "ruscus",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruscus_aculeatus._Xilvardeira.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Ruscus_aculeatus._Xilvardeira.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "iesmgb (Flickr)",
+  "file": "ruscus-2.jpg"
+ },
+ {
+  "category": "bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paper-wrapped_bouquet_%28Unsplash%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Paper-wrapped_bouquet_%28Unsplash%29.jpg",
+  "license": "CC0",
+  "author": "Lizzie amianyuhua",
+  "file": "bouquet-1.jpg"
+ },
+ {
+  "category": "bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Handmade_bouquets.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Handmade_bouquets.jpg",
+  "license": "CC BY 4.0",
+  "author": "Chiigsss2005",
+  "file": "bouquet-2.jpg"
+ },
+ {
+  "category": "bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bouquet_of_pink_roses%2C_orchids_and_gypsophila_in_Bosnia_and_Herzegovina_%282023%29-bs.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Bouquet_of_pink_roses%2C_orchids_and_gypsophila_in_Bosnia_and_Herzegovina_%282023%29-bs.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Minja Klarić",
+  "file": "bouquet-3.jpg"
+ },
+ {
+  "category": "bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White_floral_bouquet_in_sunlight_%28Unsplash%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:White_floral_bouquet_in_sunlight_%28Unsplash%29.jpg",
+  "license": "CC0",
+  "author": "chun myeon",
+  "file": "bouquet-4.jpg"
+ },
+ {
+  "category": "bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zamboanga_City_Yellow_Crafted_Flower.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Zamboanga_City_Yellow_Crafted_Flower.jpg",
+  "license": "CC0",
+  "author": "Fatima Hessa",
+  "file": "bouquet-5.jpg"
+ },
+ {
+  "category": "bridal bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridal_bouquet_white_pink_rose_stephanotis.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Bridal_bouquet_white_pink_rose_stephanotis.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Jina Lee",
+  "file": "bridal-bouquet-1.jpg"
+ },
+ {
+  "category": "bridal bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridal_bouquet_%28Unsplash%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Bridal_bouquet_%28Unsplash%29.jpg",
+  "license": "CC0",
+  "author": "Tamara Menzi",
+  "file": "bridal-bouquet-2.jpg"
+ },
+ {
+  "category": "bridal bouquet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridal_Bouquet_%282%29_%282213030464%29.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Bridal_Bouquet_%282%29_%282213030464%29.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Kaz Andrew",
+  "file": "bridal-bouquet-3.jpg"
+ },
+ {
+  "category": "flower box",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flower_box_Nicolai_Bergmann.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Flower_box_Nicolai_Bergmann.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Hanabishi",
+  "file": "flower-box-1.jpg"
+ },
+ {
+  "category": "kraft paper",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraft_tileable_1024x1024.png?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Kraft_tileable_1024x1024.png",
+  "license": "Public domain",
+  "author": "Coyau",
+  "file": "kraft-paper-1.jpg"
+ },
+ {
+  "category": "ribbon",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Satin_Ribbons.png?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:Satin_Ribbons.png",
+  "license": "CC BY-SA 4.0",
+  "author": "Jblayson",
+  "file": "ribbon-1.jpg"
+ },
+ {
+  "category": "ribbon",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DIY_Satin_Ribbon_Roses.jpg?width=800",
+  "source": "https://commons.wikimedia.org/wiki/File:DIY_Satin_Ribbon_Roses.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Megala Shankar",
+  "file": "ribbon-2.jpg"
+ },
+ {
+  "category": "carnation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BBC_Gardeners_World_-_2017-06-15_-_Andy_Mabbett_-_24.jpg/960px-BBC_Gardeners_World_-_2017-06-15_-_Andy_Mabbett_-_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:BBC_Gardeners_World_-_2017-06-15_-_Andy_Mabbett_-_24.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Andy Mabbett",
+  "file": "carnation-3.jpg",
+  "replacement": true
+ },
+ {
+  "category": "carnation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/BBC_Gardeners_World_-_2017-06-15_-_Andy_Mabbett_-_25.jpg/960px-BBC_Gardeners_World_-_2017-06-15_-_Andy_Mabbett_-_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:BBC_Gardeners_World_-_2017-06-15_-_Andy_Mabbett_-_25.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Andy Mabbett",
+  "file": "carnation-4.jpg",
+  "replacement": true
+ },
+ {
+  "category": "carnation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bouquet_of_pink_carnations.jpg/960px-Bouquet_of_pink_carnations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Bouquet_of_pink_carnations.jpg",
+  "license": "CC BY 2.0",
+  "author": "Kain Kalju",
+  "file": "carnation-5.jpg",
+  "replacement": true
+ },
+ {
+  "category": "carnation",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Carnation_%2854028429090%29.jpg/960px-Carnation_%2854028429090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Carnation_(54028429090).jpg",
+  "license": "CC0",
+  "author": "Mustang Joe",
+  "file": "carnation-6.jpg",
+  "replacement": true
+ },
+ {
+  "category": "lily",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bloom_-_Lilium_bulbiferum.jpg/960px-Bloom_-_Lilium_bulbiferum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Bloom_-_Lilium_bulbiferum.jpg",
+  "license": "CC BY 4.0",
+  "author": "Dkphotos",
+  "file": "lily-4.jpg",
+  "replacement": true
+ },
+ {
+  "category": "lily",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Lily_01_%287733309392%29.jpg/960px-Lily_01_%287733309392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Lily_01_(7733309392).jpg",
+  "license": "CC BY 2.0",
+  "author": "Tom Hilton",
+  "file": "lily-5.jpg",
+  "replacement": true
+ },
+ {
+  "category": "lily",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Lily_and_reflection_-_Flickr_-_scott1346.jpg/960px-Lily_and_reflection_-_Flickr_-_scott1346.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Lily_and_reflection_-_Flickr_-_scott1346.jpg",
+  "license": "CC BY 2.0",
+  "author": "scott1346 from Mechanicsville, MD, USA",
+  "file": "lily-6.jpg",
+  "replacement": true
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/-_Flower_05_-.jpg/960px--_Flower_05_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:-_Flower_05_-.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "User:Nino Barbieri",
+  "file": "ranunculus-3.jpg",
+  "replacement": true
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/-_Flower_07_-.jpg/960px--_Flower_07_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:-_Flower_07_-.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "User:Nino Barbieri",
+  "file": "ranunculus-4.jpg",
+  "replacement": true
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/-_Flower_18_-.jpg/960px--_Flower_18_-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:-_Flower_18_-.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "User:Nino Barbieri",
+  "file": "ranunculus-5.jpg",
+  "replacement": true
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Chrysanthemum_rose.jpg/960px-Chrysanthemum_rose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_rose.jpg",
+  "license": "CC BY 2.0",
+  "author": "Paul Friel from Guildford, UK",
+  "file": "ranunculus-6.jpg",
+  "replacement": true
+ },
+ {
+  "category": "ranunculus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flower_%2826240918763%29.jpg/960px-Flower_%2826240918763%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Flower_(26240918763).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Susanne Nilsson",
+  "file": "ranunculus-7.jpg",
+  "replacement": true
+ },
+ {
+  "category": "thumbelina",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/-59_100_Carciumareasa_%28Zinnia_elegans%29_%2850166775192%29.jpg/960px--59_100_Carciumareasa_%28Zinnia_elegans%29_%2850166775192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:-59_100_Carciumareasa_(Zinnia_elegans)_(50166775192).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Carol VanHook",
+  "file": "thumbelina-2.jpg",
+  "replacement": true
+ },
+ {
+  "category": "thumbelina",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2016-07-27_19-43-15-BA.jpg/960px-2016-07-27_19-43-15-BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-07-27_19-43-15-BA.jpg",
+  "license": "CC BY 3.0",
+  "author": "Niepokój Zbigniew",
+  "file": "thumbelina-3.jpg",
+  "replacement": true
+ },
+ {
+  "category": "thumbelina",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2016-07-27_19-43-20-BA.jpg/960px-2016-07-27_19-43-20-BA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-07-27_19-43-20-BA.jpg",
+  "license": "CC BY 3.0",
+  "author": "Niepokój Zbigniew",
+  "file": "thumbelina-4.jpg",
+  "replacement": true
+ },
+ {
+  "category": "thumbelina",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/20261004_%EC%97%B4%EB%A6%B0%EC%86%A1%ED%98%842.jpg/960px-20261004_%EC%97%B4%EB%A6%B0%EC%86%A1%ED%98%842.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:20261004_%EC%97%B4%EB%A6%B0%EC%86%A1%ED%98%842.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "슐라",
+  "file": "thumbelina-5.jpg",
+  "replacement": true
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Eustoma_grandiflorum_%27Echo_Blue%27_JRVdH_01.jpg/960px-Eustoma_grandiflorum_%27Echo_Blue%27_JRVdH_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_grandiflorum_%27Echo_Blue%27_JRVdH_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Cephas",
+  "file": "lisianthus-5.jpg",
+  "replacement": true
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Eustoma_grandiflorum_%27Echo_Blue%27_JRVdH_03.jpg/960px-Eustoma_grandiflorum_%27Echo_Blue%27_JRVdH_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_grandiflorum_%27Echo_Blue%27_JRVdH_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Cephas",
+  "file": "lisianthus-6.jpg",
+  "replacement": true,
+  "rejected": "leftover background inside / around the bloom"
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Eustoma_head.jpg/960px-Eustoma_head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_head.jpg",
+  "license": "CC BY 2.0",
+  "author": "Rachel C from Scotland",
+  "file": "lisianthus-7.jpg",
+  "replacement": true
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Eustoma_russelianum_perfil.JPG/960px-Eustoma_russelianum_perfil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_russelianum_perfil.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Victor M. Vicente Selvas",
+  "file": "lisianthus-8.jpg",
+  "replacement": true,
+  "rejected": "stem lies sideways, looks wrong in a bouquet"
+ },
+ {
+  "category": "lisianthus",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Eustoma_side.jpg/960px-Eustoma_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Eustoma_side.jpg",
+  "license": "CC BY 2.0",
+  "author": "Rachel C from Scotland",
+  "file": "lisianthus-9.jpg",
+  "replacement": true,
+  "rejected": "stem lies sideways, looks wrong in a bouquet"
+ },
+ {
+  "category": "gerbera",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/African_Daisy_-_22800206616.jpg/960px-African_Daisy_-_22800206616.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:African_Daisy_-_22800206616.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Anup Shah",
+  "file": "gerbera-5.jpg",
+  "replacement": true
+ },
+ {
+  "category": "gerbera",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Barberton_Daisy_%282077215021%29.jpg/960px-Barberton_Daisy_%282077215021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Barberton_Daisy_(2077215021).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Dinesh Valke from Thane, India",
+  "file": "gerbera-6.jpg",
+  "replacement": true
+ },
+ {
+  "category": "gerbera",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Barberton_Daisy_%28Gerbera_jamesonii%29_%2832372962303%29.jpg/960px-Barberton_Daisy_%28Gerbera_jamesonii%29_%2832372962303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:Barberton_Daisy_(Gerbera_jamesonii)_(32372962303).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Bernard DUPONT from FRANCE",
+  "file": "gerbera-7.jpg",
+  "replacement": true
+ },
+ {
+  "category": "gerbera",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/BarbertonDaisy%E2%80%8C_pj.JPG/960px-BarbertonDaisy%E2%80%8C_pj.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:BarbertonDaisy%E2%80%8C_pj.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Primejyothi",
+  "file": "gerbera-8.jpg",
+  "replacement": true
+ },
+ {
+  "category": "sunflower",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/2010_sonnenblume_%28Helianthus_annuus%29.JPG/960px-2010_sonnenblume_%28Helianthus_annuus%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:2010_sonnenblume_(Helianthus_annuus).JPG",
+  "license": "Public domain",
+  "author": "Michael Hoelzl",
+  "file": "sunflower-3.jpg",
+  "replacement": true
+ },
+ {
+  "category": "sunflower",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/313%2C_Taiwan%2C_%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B0%96%E7%9F%B3%E9%84%89%E7%A7%80%E5%B7%92%E6%9D%91_-_panoramio_%2812%29.jpg/960px-313%2C_Taiwan%2C_%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B0%96%E7%9F%B3%E9%84%89%E7%A7%80%E5%B7%92%E6%9D%91_-_panoramio_%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "source": "https://commons.wikimedia.org/wiki/File:313,_Taiwan,_%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%B0%96%E7%9F%B3%E9%84%89%E7%A7%80%E5%B7%92%E6%9D%91_-_panoramio_(12).jpg",
+  "license": "CC BY 3.0",
+  "author": "徐月春",
+  "file": "sunflower-4.jpg",
+  "replacement": true,
+  "rejected": "leftover background inside / around the bloom"
+ }
+]
